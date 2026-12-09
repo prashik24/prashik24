@@ -49,8 +49,10 @@ An AI-powered travel planning and collaboration platform that helps users discov
 
 **Tech Stack:** React 19, Node.js, Express.js, FastAPI, Gemini AI, MongoDB, Socket.IO, Razorpay.
 
-- 🌐 [Live Demo](https://ontrip-frontend.onrender.com/)
-- 💻 [Source Code](https://github.com/prashik24/OnTrip)
+<p>
+  <a href="https://ontrip-frontend.onrender.com/"><img src="https://img.shields.io/badge/🌐_Live_Demo-064E3B?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/prashik24/OnTrip"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
 
 ---
 
@@ -96,6 +98,7 @@ Voice-first mandi intelligence for Uttar Pradesh farmers to compare imported Agm
 **Tech Stack:** HTML, CSS, JavaScript, Python, FastAPI, Upstash Redis, SQLite, PostGIS, OSRM, Sarvam AI.
 
 <p>
+  <a href="https://krishisahay-up-1.onrender.com/"><img src="https://img.shields.io/badge/🌐_Live_Demo-064E3B?style=for-the-badge" alt="Live Demo" /></a>
   <a href="https://github.com/prashik24"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
 </p>
 
@@ -117,8 +120,10 @@ A modern calendar application designed to manage dates, events, and daily notes 
 
 **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS.
 
-- 🌐 [Live Demo](https://calendar-wkay.onrender.com/)
-- 💻 [Source Code](https://github.com/prashik24/Calendar)
+<p>
+  <a href="https://calendar-wkay.onrender.com/"><img src="https://img.shields.io/badge/🌐_Live_Demo-064E3B?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/prashik24/Calendar"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
 
 ---
 
@@ -138,8 +143,10 @@ A responsive Amazon-inspired shopping interface with interactive product layouts
 
 **Tech Stack:** HTML5, CSS3, JavaScript.
 
-- 🌐 [Live Demo](https://prashik24.github.io/Amazon/)
-- 💻 [Source Code](https://github.com/prashik24/Amazon)
+<p>
+  <a href="https://prashik24.github.io/Amazon/"><img src="https://img.shields.io/badge/🌐_Live_Demo-064E3B?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/prashik24/Amazon"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
 
 <p align="center">
   <strong>✨ Explore more projects and technical details on my portfolio.</strong><br/>
