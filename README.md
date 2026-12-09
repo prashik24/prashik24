@@ -71,12 +71,37 @@ A complete e-commerce application featuring authentication, product management, 
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB Atlas, JWT, Tailwind CSS, Brevo.
 
-- 🌐 [Live Demo](https://shopkart-fontent.onrender.com/)
-- 💻 [Source Code](https://github.com/prashik24/ShopKart)
+<p>
+  <a href="https://shopkart-fontent.onrender.com/"><img src="https://img.shields.io/badge/🌐_Live_Demo-064E3B?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/prashik24/ShopKart"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
 
 ---
 
-### 3. 📅 Interactive Calendar & Event Planner
+### 3. 🌾 KrishiSahay UP — Voice-First Mandi Intelligence
+
+<p align="center">
+<img src="./assets/krishisahay-architecture.svg" alt="KrishiSahay UP Voice-First Mandi Intelligence animated architecture" width="100%" />
+</p>
+
+Voice-first mandi intelligence for Uttar Pradesh farmers to compare imported Agmarknet 2.0 prices, review official MSP references, and explore district-aware mandi routes.
+
+**Key Features:**
+- Official UP market signals &amp; MSP distress alerts with source freshness.
+- Voice-first Hindi advisory via Sarvam Saaras ASR &amp; Bulbul TTS.
+- District-aware mandi routes using Bhuvan/NRSC, PostGIS, and OSRM.
+- Read-only UP Agriculture Department AgriDarshan scheme listings.
+- IVR (Twilio) and WhatsApp intake with privacy-limited Redis sessions.
+
+**Tech Stack:** HTML, CSS, JavaScript, Python, FastAPI, Upstash Redis, SQLite, PostGIS, OSRM, Sarvam AI.
+
+<p>
+  <a href="https://github.com/prashik24"><img src="https://img.shields.io/badge/💻_Source_Code-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" /></a>
+</p>
+
+---
+
+### 4. 📅 Interactive Calendar & Event Planner
 
 <p align="center">
 <img src="./assets/calendar-architecture.svg" alt="Interactive Calendar & Event Planner animated architecture" width="100%" />
@@ -97,7 +122,7 @@ A modern calendar application designed to manage dates, events, and daily notes 
 
 ---
 
-### 4. 🛍️ Amazon Clone — E-Commerce Frontend
+### 5. 🛍️ Amazon Clone — E-Commerce Frontend
 
 <p align="center">
 <img src="./assets/amazon-architecture.svg" alt="Amazon Clone E-Commerce Frontend animated architecture" width="100%" />

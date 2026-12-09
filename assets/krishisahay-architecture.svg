@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bgKrishi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="glowKrishi">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="14" fill="url(#bgKrishi)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="36" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="2">PROJECT 03 · VOICE-FIRST MANDI INTELLIGENCE (UP)</text>
+  <text x="36" y="62" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="800">KrishiSahay UP — Agmarknet 2.0, MSP Guardrails &amp; Hindi Voice</text>
+  <rect x="920" y="22" width="244" height="28" rx="14" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+  <text x="1042" y="40" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">FASTAPI + SARVAM + POSTGIS</text>
+
+  <!-- Paths -->
+  <path id="kP1" d="M 250 165 L 320 165" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+  <path id="kP2" d="M 550 135 L 630 105" fill="none" stroke="#34D399" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+  <path id="kP3" d="M 550 165 L 630 165" fill="none" stroke="#818CF8" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+  <path id="kP4" d="M 550 195 L 630 225" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+  <path id="kP5" d="M 880 105 L 950 145" fill="none" stroke="#34D399" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+  <path id="kP6" d="M 880 225 L 950 185" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 5" opacity="0.55"/>
+
+  <circle r="4.5" fill="#38BDF8" filter="url(#glowKrishi)"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#kP1"/></animateMotion></circle>
+  <circle r="4.5" fill="#34D399" filter="url(#glowKrishi)"><animateMotion dur="1.7s" repeatCount="indefinite" begin="0.3s"><mpath href="#kP2"/></animateMotion></circle>
+  <circle r="4.5" fill="#818CF8" filter="url(#glowKrishi)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="0.5s"><mpath href="#kP3"/></animateMotion></circle>
+  <circle r="4.5" fill="#F59E0B" filter="url(#glowKrishi)"><animateMotion dur="1.7s" repeatCount="indefinite" begin="0.7s"><mpath href="#kP4"/></animateMotion></circle>
+  <circle r="4.5" fill="#34D399" filter="url(#glowKrishi)"><animateMotion dur="1.6s" repeatCount="indefinite" begin="1.0s"><mpath href="#kP5"/></animateMotion></circle>
+  <circle r="4.5" fill="#F59E0B" filter="url(#glowKrishi)"><animateMotion dur="1.6s" repeatCount="indefinite" begin="1.2s"><mpath href="#kP6"/></animateMotion></circle>
+
+  <g transform="translate(36, 115)">
+    <rect width="214" height="100" rx="12" fill="#0B1120" stroke="#38BDF8" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">FARMER CHANNELS</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Web + IVR + WA</text>
+    <text x="16" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">HTML/JS · Twilio · Meta</text>
+  </g>
+
+  <g transform="translate(320, 115)">
+    <rect width="230" height="100" rx="12" fill="#0B1120" stroke="#818CF8" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#818CF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">API &amp; ADVISORY</text>
+    <text x="16" y="54" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">FastAPI (:8000)</text>
+    <text x="16" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">MSP Guardrails · /ws/voice</text>
+  </g>
+
+  <g transform="translate(630, 74)">
+    <rect width="250" height="62" rx="10" fill="#0B1120" stroke="#34D399" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#34D399" font-family="ui-monospace, monospace" font-size="11" font-weight="700">HINDI VOICE</text>
+    <text x="16" y="48" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Sarvam Saaras ASR &amp; Bulbul</text>
+  </g>
+
+  <g transform="translate(630, 144)">
+    <rect width="250" height="52" rx="10" fill="#0B1120" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="16" y="22" fill="#818CF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">MARKET DATA</text>
+    <text x="16" y="42" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Agmarknet 2.0 + Redis/SQLite</text>
+  </g>
+
+  <g transform="translate(630, 204)">
+    <rect width="250" height="62" rx="10" fill="#0B1120" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SPATIAL &amp; SCHEMES</text>
+    <text x="16" y="48" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Bhuvan/PostGIS + OSRM</text>
+  </g>
+
+  <g transform="translate(950, 115)">
+    <rect width="214" height="100" rx="12" fill="#064E3B" stroke="#10B981" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">VERIFIED OUTPUT</text>
+    <text x="16" y="54" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Mandi Advisory</text>
+    <text x="16" y="78" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="12">Prices · Routes · Hindi Audio</text>
+  </g>
+
+  <rect x="36" y="294" width="1128" height="40" rx="8" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="56" y="319" fill="#34D399" font-family="ui-monospace, monospace" font-size="12">DATA INTEGRITY: Only validated UP Agmarknet observations · Missing data stays marked unavailable</text>
+</svg>
