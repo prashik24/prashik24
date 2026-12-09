@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bgNumpy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="14" fill="url(#bgNumpy)" stroke="#334155" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.5">OPEN SOURCE // NUMPY UPSTREAM CONTRIBUTIONS</text>
+  <text x="1164" y="42" text-anchor="end" fill="#64748B" font-family="ui-monospace, monospace" font-size="12">github.com/numpy/numpy</text>
+  <line x1="36" y1="58" x2="1164" y2="58" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stat Cards -->
+  <g transform="translate(36, 80)">
+    <rect width="356" height="126" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">SCIENTIFIC PYTHON</text>
+    <text x="24" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="24" font-weight="800">NumPy Core</text>
+    <text x="24" y="98" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Upstream PRs, Documentation &amp; Tests</text>
+  </g>
+
+  <g transform="translate(422, 80)">
+    <rect width="356" height="126" rx="12" fill="#1E293B" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#818CF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">WORKFLOW</text>
+    <text x="24" y="68" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="24" font-weight="800">CI &amp; Code Review</text>
+    <text x="24" y="98" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Pytest, Typing &amp; Array API Compliance</text>
+  </g>
+
+  <g transform="translate(808, 80)">
+    <rect width="356" height="126" rx="12" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">COMMUNITY IMPACT</text>
+    <text x="24" y="68" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="24" font-weight="800">Active Contributor</text>
+    <text x="24" y="98" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="14">Collaborating with NumPy Maintainers</text>
+  </g>
+</svg>
