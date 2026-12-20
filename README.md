@@ -157,6 +157,10 @@ A responsive Amazon-inspired shopping interface with interactive product layouts
 
 ## 🏆 Competitive Programming & Achievements
 
+<p align="center">
+<img src="./assets/numpy-contributions.svg" alt="Prashik Humane NumPy upstream open source contributions" width="100%" />
+</p>
+
 - ⭐ **CodeChef:** 4-Star Programmer — Peak Rating **1800**.
 - ⭐ **Codeforces:** Specialist — Maximum Rating **1572**.
 - 🧠 **DSA:** **575+** algorithmic problems solved.
